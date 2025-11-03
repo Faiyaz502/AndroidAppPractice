@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prothom Alo Front Page</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+          integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="media.css">
+    <style>
+
+
+        .navbar-nav {
+            margin: auto;
+          }
+          .navbar-brand img {
+            height: 60px;
+          }
+          @media (max-width: 771px) {
+            .navbar-nav {
+              margin: 0;
+            }
+
+            .fix {
+              display: block !important;
+              position: fixed !important;
+              left: 0 !important;
+              top: 0 !important;
+            }
+            .logo a img {
+              height: 2.75rem ;
+              width: 8.75rem ;
+              margin-left: 5px;
+          }
+          .addsize {
+            font-size: 2rem;
+          }
+          .detail {
+            font-size: .7rem;
+
+        }
+        .bor {
+          border-top: 0px solid rgba(128, 128, 128, 0.334);
+          border-bottom:.5px solid rgba(128, 128, 128, 0.866);
+          margin-top: 0px;
+
+        }
+
+        .smallnav1 {
+          position: absolute;
+          right: 0;
+          top: 1.8rem;
+
+        }
+        .smallnav2 {
+          position: absolute;
+          right: 6rem;
+          top: 1.8rem;
+          border-left: none;
+          padding-left: 2rem;
+
+        }
+        .brl {
+         border: none;
+        }
+        .brl1 {
+         border: none;
+        }
+        .time {
+          font-size: .7rem;
+        }
+        .brls {
+          border-left:none ;
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+          }
+
+
+
+
+                * {
+            margin: 0px;
+            padding: 0px ;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+
+        .logo a img {
+            height: 3.75rem ;
+            width: 16.75rem ;
+        }
+        .addsize {
+            font-size: 5rem;
+        }
+        .logo {
+            height: 7.25rem ;
+        }
+        .logo-side {
+            height: 7.25rem;
+            margin-top: 1.8rem;
+
+        }
+        .logonews {
+            font-size: .8rem;
+            height: 3rem;
+        }
+        .logonews p i {
+            color: red;
+            margin-left: 2px;
+            margin-right: 2px;
+        }
+        .logonews img {
+           overflow: hidden;
+            transition: transform 0.3s ease;
+            overflow: hidden;
+
+        }
+
+
+
+        .logonews img:hover {
+            transform: scale(1.02);
+            cursor: pointer;
+        }
+
+        .content1 img {
+            transition: transform 0.3s ease;
+        }
+
+        .content1 img:hover {
+            transform: scale(1.02);
+            cursor: pointer;
+
+        }
+
+        .heffect {
+            color: black;
+            text-decoration: none;
+
+        }
+        .heffect:hover {
+            color: rgb(3, 73, 224);
+        }
+
+        /* -------------navbar-------- */
+
+        .nav li {
+            width:6%;
+            height: 55px;
+            font-size: 0.8rem;
+
+
+
+
+        }
+        .secnav div a span {
+            font-size: 0.8rem;
+        }
+        .secnav div {
+            position: relative;
+            bottom: 15px;
+            height: 50px;
+            align-items: center;
+
+
+        }
+        .secnav {
+            width: 418px;
+
+
+        }
+        .nav01 {
+            border: 2px solid black;
+
+
+
+        }
+        .div1 {
+            height: 3rem;
+            width: 6rem;
+            text-align: center;
+            border-left: .5px solid rgba(128, 128, 128, 0.334);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hov:hover {
+            color: rgb(24, 124, 255) !important;
+        }
+
+
+
+
+
+
+
+
+
+        /* -----------body------ */
+        .content1 a h4 {
+            font-size: 1rem;
+            line-height: 30px;
+            line-height: 1.5rem;
+
+        }
+        .div1 a:hover ,
+        .div1 a:hover i,
+        .div1 a:hover span {
+            color: rgb(23, 110, 224);
+
+        }
+        a h4:hover {
+            color: rgb(23, 110, 224);
+        }
+        a h4:hover span {
+            color: rgb(23, 110, 224) !important;
+        }
+
+        .links {
+            margin-top: 30px;
+           font-weight: 500;
+        }
+        .links a:hover {
+            color: rgb(23, 110, 224);
+            font-size: 16px;
+        }
+        /* -----new---- */
+        .detail {
+            font-size: .9rem;
+            margin-top: 5px;
+        }
+        a {
+            text-decoration: none;
+            color: black;
+        }
+        .time {
+            font-size: .8rem;
+        }
+        .head2 {
+            font-size: .8rem;
+        }
+        .hm {
+            margin-right: 2.8rem;
+            padding: 0 auto;
+            position: relative;
+            right: 1.15rem;
+            border-right:.5px solid rgba(128, 128, 128, 0.334) ;
+        }
+        .bor {
+            border-top:.5px solid rgba(128, 128, 128, 0.334);
+            border-bottom:.5px solid rgba(128, 128, 128, 0.866);
+            box-shadow: 0px 1.5px -0px -0px rgb(162, 160, 160);
+        }
+
+          .close-button {
+            position: absolute;
+            top: 23px;
+            right: 10px;
+            background:transparent;
+            color: black;
+            border: none;
+            border-radius: 50%;
+
+            width: 2rem;
+            height: 2rem;
+            cursor: pointer;
+            font-weight: bold;
+          }
+
+        .circle {
+            font-size: .5rem;
+            position: relative;
+            bottom: 2px;
+            color: grey;
+        }
+
+
+        .nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+
+            background-color: white !important;
+            color: black !important;
+            border-bottom: 2px solid red;
+
+        }
+
+
+        .hov div a h6:hover {
+
+                color: rgb(23, 110, 224);
+
+        }
+
+        .brl {
+            border-right: 1px solid grey;
+        }
+
+        .brl1 {
+            border-right: 1px solid rgba(128, 128, 128, 0.502);
+
+        }
+        .brls {
+            border-left: 1px solid grey;
+
+        }
+
+
+    </style>
+
+
+
+
+</head>
+
+<body>
+
+<!-- --------------------HEAD---------- -->
+
+<header>
+
+
+    <!-- -----------logo section---------- -->
+
+
+    <section class="contianer-fluid ">
+        <div class="container ps-0">
+            <div class=" " style="height: 7rem;">
+                <div class="row">
+
+
+
+
+                    <div class="col-lg-4 col-10 d-flex align-items-center justify-content-start "
+                         style="height: 6rem;">
+
+                        <div class="logo align-content-center">
+                            <a href=""><img src="prothom-alo-seeklogo.png" alt="Prothom Alo" class="img-fluid"></a>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="col-lg-8 d-lg-flex d-none " style="height: 6rem;">
+                        <div class="logo-side d-flex gap-3">
+
+                            <div class="logonews d-flex  gap-2 border-end border-2">
+
+                                <img src="prothomalo-bangla_2025-04-17_3kik2vg6_Web.avif" width="50%" alt="">
+                                <p> <i class="fa-regular fa-circle-play"></i> <a class="heffect" href=""> টাইম
+                                    ম্যাগাজিনে
+                                    বিশ্বের ১০০ প্রভাবশালীর তালিকায় ড.
+                                    ইউনূস </a></p>
+
+
+                            </div>
+
+                            <div class="logonews d-flex gap-2 border-end border-2">
+
+
+                                <img src="prothomalo-bangla_2025-04-17_pzof9emn_01.avif" width="50%" class="img"
+                                     alt="">
+                                <p class=""> <i class="fa-regular fa-circle-play"></i> <a class="heffect" href="">
+                                    ওজন
+                                    বাড়াতে চান? খেতে পারেন যে চার ফল
+                                </a></p>
+
+
+                            </div>
+
+
+                            <div class="logonews d-flex gap-2 ">
+
+
+                                <img src="prothomalo-bangla_2025-04-17_xc97dape_3b4e57b8-4f0c-4511-a3fd-f79497d9e912.avif"
+                                     width="50%" alt="">
+                                <p> <i class="fa-solid fa-camera"></i> <a class="heffect" href=""> এক সিনেমায় ২০০
+                                    কোটি!
+                                    ভারতের সবচেয়ে বেশি</a>
+                                </p>
+
+
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+    </section>
+
+
+    <!-- ----------navbar---------- -->
+
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white ps-0 ">
+        <div class="container-fluid ps-0">
+
+            <div class="container ps-0">
+
+
+
+                <!-- Toggler -->
+                <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar Content -->
+
+                <div class="collapse navbar-collapse bor " id="">
+                    <!-- Center Nav -->
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 ms-2 ">
+                        <li class="nav-item"><a class="nav-link text-dark hov mb-1  " href="#">সর্বশেষ</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">রাজনীতি</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">বাংলাদেশ</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">অপরাধ</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">বিশ্ব</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">বাণিজ্য</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">মতামত</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">খেলা</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">বিনোদন</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">চাকরি</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark hov" href="#">জীবনযাপন</a></li>
+
+                    </ul>
+
+                    <!-- Right Icons -->
+                    <div id="navbarContent"
+                         class=" collapse navbar-collapse d-lg-flex d-none justify-content-between"
+                         style="width: 450px;">
+
+                        <div class="div1 ">
+                            <a href="#" class="nav-link">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <span>খুঁজুন</span></a>
+                        </div>
+                        <div class="div1 w-25 ">
+                            <a href="#" class="nav-link "><i class="fa-solid fa-newspaper"></i>
+                                <span>ই-পেপার</span></a>
+                        </div>
+                        <div class="div1  " style="background-color: rgba(255, 0, 0, 0.153);">
+                            <a href="#" class="nav-link"><i class="fa-solid fa-globe"></i>
+                                <span> Eng</span></a>
+                        </div>
+                        <div class="div1 me-3 ">
+                            <a href="#" class="nav-link "><i class="fa-solid fa-user"></i>
+                                <span>Login</span></a>
+                        </div>
+                        <div class="div1 ps-0 hm " style="width: 3rem;">
+                            <a href="#" class="nav-link "><i class="fa-solid fa-bars"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+
+
+    <!-- -----small screen--- -->
+
+    <div class="div1 smallnav2  d-md-none ">
+        <a href="#" class="nav-link">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+    </div>
+
+    <div class="div1 smallnav1 d-md-none  ">
+        <a href="#" class="nav-link "><i class="fa-solid fa-user"></i>
+            <span>Login</span></a>
+    </div>
+
+
+</header>
+
+
+<!-- -------------Body------------>
+
+
+
+<main class="container-fluid">
+
+    <div class="container">
+
+
+
+        <!-- ---------add Section ---------- -->
+
+        <div class="row">
+            <div class="col-12 ">
+                <div class=" my-4   "><img src="https://tpc.googlesyndication.com/simgad/17350130434850932685" class="img-fluid" alt=""></div>
+            </div>
+
+        </div>
+
+        <div class="row fixed-bottom " style="height: 8.5rem;">
+            <div class="col-12 bg-light" id="adddiv">
+                <button class="close-button" onclick="closeDiv()">×</button>
+                <div class=" my-4 text-center fs-1"><img src="https://tpc.googlesyndication.com/daca_images/simgad/8958211770570126575" class="img-fluid w-100"  alt=""></div>
+            </div>
+
+        </div>
+
+
+
+        <!-- --------------news------------ -->
+
+
+        <div class="part1 mt-2">
+
+
+            <!-- ---------left------ -->
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-6 col-12   border-secondary pe-3 brl ">
+
+
+
+                    <div class="content1 d-flex">
+                        <a href="" class="">
+                            <h4><span class="text-danger">রাশিয়া–ইউক্রেন সংঘাত</span> শিগগির অগ্রগতি না হলে যুদ্ধ
+                                বন্ধে
+                                মধ্যস্থতা বাদ দেবে যুক্তরাষ্ট্র</h4>
+                        </a>
+                        <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-03-28%2Fupog65c5%2Fmarco-rubio.jpg?rect=107%2C0%2C440%2C440&w=190&auto=format%2Ccompress&fmt=avif"
+                             class="ps-1" height="76px" width="99px" alt="">
+                    </div>
+                    <div class=" lh-5 detail">
+                        <a href="" class="text-secondary">ফ্রান্সের প্যারিসে মার্কিন পররাষ্ট্রমন্ত্রী মার্কো রুবিও
+                            এই
+                            হুঁশিয়ারি দিয়েছেন। এর আগে সেখানে ইউরোপীয় ও ইউক্রেনীয় কর্মকর্তাদের সঙ্গে বৈঠক করেন
+                            তিনি।</a>
+                    </div>
+                    <div class="text-secondary mt-4 time">
+                        ১ ঘণ্টা আগে
+                    </div>
+                    <br>
+
+
+
+
+                    <div class="content1 d-lg-flex d-inline  my-0 border-top  pt-3">
+                        <a href="">
+                            <h4><span class="text-danger">চারুশিল্পী মানবেন্দ্রর বাড়িতে অগ্নিসংযোগ</span> ‘আমার
+                                পরিবার
+                                আতঙ্কে আছে, শিল্পীসত্তাও আঘাতপ্রাপ্ত হয়েছে’</h4>
+                        </a>
+                        <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-18%2F936selz2%2FManikgonjDH053120250418MANIKGANJ-PICTURE-18.04.25-1.jpg?rect=0%2C0%2C1899%2C1266&w=180&auto=format%2Ccompress&fmt=avif"
+                             class="pe-1 ms-1" height="76px" width="99px" alt="">
+                    </div>
+                    <div class=" detail lh-5">
+                        <a href="" class="text-secondary">মানিকগঞ্জ সদর উপজেলা চান্দইর গ্রামে পুড়ে যাওয়া
+                            বাড়িতে
+                            মানবেন্দ্র ঘোষ সাংবাদিকদের এই শঙ্কার কথা জানান।</a>
+                    </div>
+                    <div class="text-secondary time mt-4">
+                        ১ ঘণ্টা আগে
+                    </div>
+                    <br>
+
+
+
+
+
+                    <div class="content1 d-flex border-top   pt-3">
+                        <a href="">
+                            <h4>সিরাজগঞ্জে বিএনপি নেতাকে হাতুড়িপেটা, অভিযোগ জামায়াত-শিবিরের বিরুদ্ধে</h4>
+                        </a>
+                        <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-18%2Fkx9ywtik%2FChatGPT-Image-Apr-18-2025-074725-PM.png?rect=0%2C171%2C1024%2C683&w=180&auto=format%2Ccompress&fmt=avif"
+                             class="" height="76px" width="99px" alt="">
+                    </div>
+                    <div class="lh-5 detail">
+                        <a href="" class="text-secondary">ফ্রান্সের প্যারিসে মার্কিন পররাষ্ট্রমন্ত্রী মার্কো রুবিও
+                            এই
+                            হুঁশিয়ারি দিয়েছেন। এর আগে সেখানে ইউরোপীয় ও ইউক্রেনীয় কর্মকর্তাদের সঙ্গে বৈঠক করেন
+                            তিনি।</a>
+                    </div>
+                    <div class="text-secondary time mt-4">
+                        ১ ঘণ্টা আগে
+                    </div>
+                    <div class="links"><a href="" class="border-top pt-3">বাংলাদেশের সঙ্গে বৈঠকে দ্বিপক্ষীয় সম্পর্ক
+                        পুনরুজ্জীবিত করার অঙ্গীকার প্রতিফলিত হয়েছে: পাকিস্তান</a></div>
+                    <div class="links"><a href="" class="border-top pt-3">ব্রাজিল, রিয়াল মাদ্রিদ, আনচেলত্তি ও
+                        ক্লপ—কে
+                        কার</a></div>
+                    <div class="links"><a href="" class="border-top pt-3">গাজায় ইসরায়েলি হামলায় একসঙ্গে নিহত হলেন
+                        পরিবারের ১০ সদস্য</a></div>
+                    <div class="links"><a href="" class="border-top pt-3">বেড়েছে তেল, চাল ও পেঁয়াজের দাম, কমেছে
+                        মুরগির</a></div>
+                    <div class="links"><a href="" class="border-top pt-3">পররাষ্ট্রসচিব পর্যায়ের বৈঠক পাকিস্তানের
+                        ক্ষমা
+                        চাওয়াসহ তিন বিষয়ে সুরাহা চেয়েছে বাংলাদেশ</a></div>
+
+
+
+                </div>
+
+
+                <!-- -----middle---- -->
+
+
+                <div class="col-lg-6 col-md-6 col-sm-6 col-12 mt-lg-0 mt-sm-0 mt-3 ">
+
+
+                    <!-- -----1st---- -->
+                    <div class="row">
+
+                        <div
+                                class=" col-lg-12 col-12 d-lg-flex d-inline border-bottom border-secondary my-sm-0 my-4 ms-2 ">
+
+                            <div class="content1">
+                                <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-24%2F7va9t2x0%2FKHULNADH063020250424KHULNA-ANONDO-5.JPG.JPG?rect=1%2C0%2C6662%2C4441&w=420&auto=format%2Ccompress&fmt=avif"
+                                     height="5rem" class=" w-100 img-fluid " alt="">
+                                <p style="font-size: .7rem;" class="text-secondary mt-2">উপাচার্য ও সহ–উপাচার্যকে
+                                    অব্যাহতি দেওয়ার ঘোষণা শোনার পর শিক্ষার্থীদের উল্লাস। আজ বৃহস্পতিবার বিকেলে
+                                    খুলনা
+                                </p>
+                            </div>
+
+                            <div class="content1 ms-2">
+                                <a href="">
+                                    <h4 class="fs-5"><span class="text-danger">কুয়েট</span> রক্তক্ষয়ী সংঘর্ষের পর ৬৫
+                                        দিনের
+                                        অচলাবস্থা, উপাচার্যের বিদায়ে অস্থিরতার অবসানের আশা
+                                    </h4>
+                                </a>
+                                <a href="" class="text-secondary detail">উপাচার্যের অপসারণের খবর পৌঁছানোর পর অনশনরত
+                                    শিক্ষার্থীরা
+                                    তাঁদের কর্মসূচি প্রত্যাহার করে নেন। বৃহস্পতিবার বিকেলে ক্যাম্পাসে বিজয় মিছিল
+                                    করেছেন
+                                    আন্দোলনকারী শিক্ষার্থীরা।
+
+                                </a>
+                                <p class="text-secondary mt-2 time"> ১ ঘণ্টা আগে</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- -----2nd---- -->
+
+                    <div class="row mt-lg-3 mt-4  ">
+
+                        <div class="col-lg-6 col-md-6  col-12 d-lg-flex   brl1  ">
+
+                            <div class="content1 ms-2">
+                                <div class=" ">
+                                    <a href="">
+                                        <h4 class="fs-6 float-lg-end ">ভ্যাটিকানের উদ্দেশে কাতার ছাড়লেন প্রধান
+                                            উপদেষ্টা
+
+                                        </h4>
+
+                                    </a>
+
+                                    <img src="https://media.prothomalo.com/prothomalo-bangla%2F2024-08-17%2Fdh74ltm5%2FYounus.webp?rect=102%2C0%2C426%2C426&w=180&auto=format%2Ccompress&fmt=avif"
+                                         height=".2rem" width="100rem"
+                                         class=" h-25 float-lg-end float-start me-lg-0 me-2 " alt="">
+
+                                </div>
+
+
+
+
+                                <div class="d-lg-inline  d-grid">
+                                    <a href="" class="text-secondary detail  ">
+                                        ইতালিতে পৌঁছার এক ঘণ্টা পর প্রধান উপদেষ্টা শুক্রবার বেলা ৩টা ১৫ মিনিটে সেন্ট
+                                        পিটার্স স্কয়ারে যাবেন এবং পোপ ফ্রান্সিসের মরদেহের প্রতি শ্রদ্ধা জানাবেন।
+
+
+
+                                    </a>
+
+                                    <p class="text-secondary mt-3 time ">৩০ মিনিট আগে </p>
+                                </div>
+                            </div>
+
+
+
+
+
+
+                        </div>
+
+
+
+
+
+
+
+                        <div class="col-lg-6 col-md-6 col-12 d-flex">
+
+                            <div class="content1 ms-2 my-lg-0 my-3">
+                                <div class=" my-lg-0 my-1">
+                                    <a href="">
+                                        <h4 class="fs-6 float-lg-end">আইপিএলে ঘুরছে ক্যামেরাওয়ালা রোবট কুকুর, কতটুকু
+                                            জানেন চম্পককে
+
+                                        </h4>
+
+                                    </a>
+
+                                    <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-25%2Fwpjza2lm%2FScreenshot-2025-04-25-141256.jpg?rect=277%2C0%2C661%2C661&w=180&auto=format%2Ccompress&fmt=avif"
+                                         height=".2rem" width="100rem"
+                                         class=" h-25 float-lg-end float-start  me-lg-0 me-2" alt="">
+
+                                </div>
+
+
+                                <div class="d-lg-inline d-grid">
+                                    <a href="" class="text-secondary detail ">
+                                        আইপিএলে গতকাল রয়্যাল চ্যালেঞ্জার্স বেঙ্গালুরু ও রাজস্থান রয়্যালসের ম্যাচ
+                                        শুরুর
+                                        আগে চার পায়ের চম্পকের সঙ্গে ভারতীয় কিংবদন্তি সুনীল গাভাস্কারকে মজা করতে দেখা
+                                        যায়।
+
+
+
+
+                                    </a>
+                                    <p class="text-secondary mt-3 time   "> ৫৭ মিনিট আগে </p>
+                                </div>
+
+                            </div>
+
+
+
+
+
+
+                        </div>
+
+
+                    </div>
+
+                    <!-- ----3rd------ -->
+
+                    <div class="row  mt-3 border-top border-secondary mx-2 pt-3">
+
+                        <!-- -------1st------ -->
+
+
+
+
+
+                        <div class="col-lg-4 col-12 brl1 ">
+
+                            <div class="content1">
+                                <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-24%2Fpgzriykf%2Fimage-266489-1745505035.jpg?rect=66%2C0%2C675%2C450&w=280&auto=format%2Ccompress&fmt=avif"
+                                     height="5rem" class=" w-100 img-fluid" alt="">
+
+                                <a href="">
+                                    <h4 class="head2 mt-2">ভারতের কাছে জড়িত থাকার অভিযোগের প্রমাণ চেয়েছেন
+                                        পাকিস্তানের পররাষ্ট্রমন্ত্রী ইসহাক দার
+                                    </h4>
+                                </a>
+                                <p class="text-secondary mt-2 time"> ২ ঘণ্টা আগে</p>
+
+
+                            </div>
+
+                        </div>
+
+                        <!-- ----------2nd------- -->
+
+                        <div class="col-lg-4 col-12 brl1">
+
+                            <div class="content1">
+                                <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-24%2Fqrr6l2py%2F%E0%A6%87%E0%A6%89%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%AD%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%93.00031224.Still002.jpg?rect=300%2C0%2C1620%2C1080&w=280&auto=format%2Ccompress&fmt=avif"
+                                     height="5rem" class=" w-100 img-fluid" alt="">
+
+                                <a href="">
+                                    <h4 class="head2 mt-2">বাংলাদেশি বাবার সন্তান এই বিখ্যাত তরুণকে কি চেনেন
+
+                                    </h4>
+                                </a>
+                                <p class="text-secondary mt-2 time"> ৭ ঘণ্টা আগে</p>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- -----------3RD--------- -->
+
+                        <div class="col-lg-4 col-12 ">
+
+                            <div class="content1">
+                                <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-25%2F9dzfkyls%2FSylhetDH077820250425Sylhet-airport-7.jpg?rect=0%2C0%2C1200%2C800&w=280&auto=format%2Ccompress&fmt=avif"
+                                     height="5rem" class=" w-100 img-fluid" alt="">
+
+                                <a href="" class="">
+                                    <h4 class="head2 mt-2">৪টি অন্তর্বাস ও পোশাকে ছিল গলানো সোনা, ওসমানী
+                                        বিমানবন্দরে আটক ১
+
+                                    </h4>
+                                </a>
+                                <p class="text-secondary mt-2 time"> ১ ঘণ্টা আগে</p>
+
+
+                            </div>
+
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+
+
+                    <!-- -----------4th--------------- -->
+
+
+                    <div class="row  mt-3 border-top border-secondary mx-2 pt-3">
+
+                        <!-- -------1st------ -->
+
+
+
+
+
+                        <div class="col-lg-4 col-12 brl1 ">
+
+                            <div class="content1">
+
+                                <a href="">
+                                    <h4 class="head2 mt-2">১০ জন নিয়েও আবাহনীকে রুখে মোহামেডানে স্বস্তি
+                                    </h4>
+                                </a>
+
+                                <div class="lh-5 detail">
+                                    <a href="" class="text-secondary">মোহামেডান-আবাহনী কোনো দলই মেলাতে পারেনি
+                                        জয়ের সমীকরণ। কুমিল্লায় আজ ৪৮ মিনিট ১০ জন নিয়ে খেলেও ড্র করেছে মোহামেডান।</a>
+                                </div>
+
+
+                                <p class="text-secondary mt-2 time"> ২ ঘণ্টা আগে</p>
+
+
+                            </div>
+
+                        </div>
+
+                        <!-- ----------2nd------- -->
+
+                        <div class="col-lg-4 col-12 brl1 ">
+
+                            <div class="content1">
+
+                                <a href="">
+                                    <h4 class="head2 mt-2">‘সিন্ধু দিয়ে হয় আমাদের পানি, নয় তাদের রক্ত বইবে’, ভারতকে
+                                        বিলাওয়ালের হুঁশিয়ারি
+
+                                    </h4>
+                                </a>
+                                <div class="lh-5 detail">
+                                    <a href="" class="text-secondary">পিপিপির প্রধান বিলাওয়াল ভুট্টো জারদারি বলেছেন,
+                                        ‘পাকিস্তানের জনগণ সাহসী। আমরা ভারতকে সর্বশক্তি দিয়ে রুখব।’
+                                    </a>
+                                </div>
+
+
+                                <p class="text-secondary mt-2 time"> ১ ঘণ্টা আগে</p>
+
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- -----------3RD--------- -->
+
+                        <div class="col-lg-4 col-12  ">
+
+                            <div class="content1">
+
+                                <a href="" class="">
+                                    <h4 class="head2 mt-2">দক্ষিণাঞ্চলীয় হরমুজগান প্রদেশের শহীদ রাজায়ী বন্দরে এ
+                                        বিস্ফোরণ হয়। এতে ৫১৬ জন আহত হয়েছেন। আহতদের স্থানীয় বিভিন্ন হাসপাতালে ভর্তি
+                                        করা হয়েছে।
+
+
+                                    </h4>
+                                </a>
+                                <p class="text-secondary mt-2 time"> ১ ঘণ্টা আগে</p>
+
+
+                            </div>
+
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+
+
+                <!-- ------right------- -->
+
+
+
+                <div class="col-lg-3  col-sm-6  col-12 ">
+
+                    <div class=" brls ps-2 ">
+
+
+
+
+                        <div class="border-bottom">
+
+
+
+                            <div class="content1 d-flex my-lg-0 mt-3">
+                                <a href="" class="">
+                                    <h4><span class="text-danger">আলতাফ পারভেজের বিশ্লেষণ </span> <i
+                                            class="fa-solid fa-circle circle"></i> রাজনৈতিক দল করে অভ্যুত্থানের
+                                        তরুণেরা কি ব্যর্থ হতে চলেছেন</h4>
+                                </a>
+                                <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-26%2F9z3j1lho%2FNCP-pic-debu.jpg?rect=17%2C0%2C738%2C492&w=180&auto=format%2Ccompress&fmt=avif"
+                                     class="ps-1" height="76px" width="99px" alt="">
+                            </div>
+                            <div class=" lh-5 detail">
+                                <a href="" class="text-secondary">দল হিসেবে আবির্ভাবের আনুষ্ঠানিক ঘোষণার পর এখনো
+                                    ম্যানিফেস্টো প্রকাশ করতে পারেনি বা করেনি এনসিপি, কেবল ৬৯৭ শব্দের একটা
+                                    ‘ঘোষণা’
+                                    ছাড়া।
+                                </a>
+                            </div>
+                            <div class="text-secondary my-2 time">
+                                ৭ ঘণ্টা আগে
+                            </div>
+
+                        </div>
+
+
+
+
+
+                        <div class=" border-bottom my-2">
+
+                            <div class="content1 d-flex mt-lg-2 mt-4">
+                                <a href="" class="">
+                                    <h4><span class="text-danger me-1">মতামত</span><i
+                                            class="fa-solid fa-circle circle"></i>
+                                        আলু, পেঁয়াজ, সবজি—কম দামে কেনার পেছনের গল্পটা...
+                                    </h4>
+                                </a>
+                                <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-26%2F1sgrtcw8%2Fpotato.jpg?rect=19%2C0%2C912%2C608&w=180&auto=format%2Ccompress&fmt=avif"
+                                     class="ps-1" height="76px" width="99px" alt="">
+                            </div>
+
+                            <div class="text-secondary my-2 mb-2 time">
+                                ৪ ঘণ্টা আগে
+                            </div>
+                        </div>
+
+
+
+
+
+
+
+                        <div class="content1 d-flex  mt-lg-2 mt-4">
+                            <a href="" class="">
+                                <h4> শেষ ওভারের নাটকীয়তায় নাসুমের ছক্কায় আবাহনীর বিপক্ষে ‘ফাইনালে’ মোহামেডান
+                                </h4>
+
+                            </a>
+                            <img src="https://media.prothomalo.com/prothomalo-bangla%2F2025-04-26%2F6wv70w8x%2F49280788915130639098264903507212238651576932n.jpg?rect=37%2C0%2C822%2C548&w=180&auto=format%2Ccompress&fmt=avif"
+                                 class="ps-1" height="76px" width="99px" alt="">
+                        </div>
+
+                        <div class="text-secondary mb-4 mt-2  time">
+                            ২৫ মিনিট আগে
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <!-- ---------------buttons----------- -->
+
+                        <div class="d-flex bor  ">
+
+                            <ul class="nav nav-pills mt-3  d-flex  justify-content-between  pt-2 pb-0"
+                                id="pills-tab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active text-black  " id="pills-home-tab"
+                                            data-bs-toggle="pill" data-bs-target="#intro" type="button" role="tab"
+                                            aria-controls="pills-home" aria-selected="true">পঠিত</button>
+                                </li>
+                                <li class="nav-item me-2 " role="presentation">
+                                    <button class="nav-link text-black" id="pills-profile-tab" data-bs-toggle="pill"
+                                            data-bs-target="#case" type="button" role="tab"
+                                            aria-controls="pills-profile" aria-selected="false">
+                                        আলোচিত</button>
+                                </li>
+                                <li class="nav-item me-5 " role="presentation">
+                                    <button class="nav-link text-black" id="pills-contact-tab" data-bs-toggle="pill"
+                                            data-bs-target="#add" type="button" role="tab" aria-controls="pills-contact"
+                                            aria-selected="false">সুখবর</button>
+                                </li>
+
+
+                            </ul>
+
+                        </div>
+
+
+                        <!-- ---------tabs---------- -->
+
+
+
+                        <div class="tab-content ms-2 " id="pills-tabContent">
+
+
+
+                            <!-- ------------------1-------------- -->
+
+
+                            <div class="tab-pane  show active " id="intro" role="tabpanel"
+                                 aria-labelledby="pills-home-tab" tabindex="0">
+
+
+
+
+                                <div class="row hov ">
+
+
+                                    <div class="col-12 py-2 border-bottom">
+                                        <h2 class="text-secondary">১</h2>
+                                        <a href="">
+                                            <h6> সিমলা চুক্তি কী, এই চুক্তি স্থগিত হলে ভারতের ওপর কী প্রভাব পড়বে
+                                            </h6>
+                                        </a>
+                                    </div>
+
+
+                                    <div class="col-12 py-2 border-bottom">
+                                        <h2 class="text-secondary"> ২</h2>
+                                        <a href="">
+                                            <h6> সিন্ধু পানি চুক্তি ভারত কি পাকিস্তানে পানির প্রবাহ আটকে দিতে পারবে
+                                            </h6>
+                                        </a>
+                                    </div>
+
+
+                                    <div class="col-12 py-2 border-bottom">
+                                        <h2 class="text-secondary"> ৩</h2>
+                                        <a href="">
+                                            <h6>উপদেষ্টা আসিফ মাহমুদ ভর্তি পরীক্ষা দিলেন নর্থ সাউথে
+                                            </h6>
+                                        </a>
+                                    </div>
+
+
+                                    <div class="col-12 py-2 border-bottom">
+                                        <h2 class="text-secondary"> ৪</h2>
+                                        <a href="">
+                                            <h6> ভারতের গণমাধ্যমে বিভ্রান্তিকর প্রতিবেদন, আইন মন্ত্রণালয়ের বিবৃতি
+                                            </h6>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 py-2 ">
+                                        <h2 class="text-secondary"> ৫</h2>
+                                        <a href="">
+                                            <h6>
+                                                ভারত-পাকিস্তান সীমান্তে গোলাগুলি, ফিরছেন ভিসা বাতিল হওয়া নাগরিকেরা
+                                            </h6>
+                                        </a>
+                                    </div>
+
+
+                                </div>
+
+
+                            </div>
+
+
+                            <!-- ----------2nd------- -->
+
+
+
+
+                            <div class="tab-pane fade" id="case" role="tabpanel" aria-labelledby="pills-profile-tab"
+                                 tabindex="0">
+
+
+                                <div class="col-12 py-2 border-bottom">
+                                    <h2 class="text-secondary">১</h2>
+                                    <a href="">
+                                        <h6>
+                                            ক্রিকেটের ‘মব জাস্টিস’ তাহলে এ রকম </h6>
+                                    </a>
+                                </div>
+                                <div class="col-12 py-2 border-bottom">
+                                    <h2 class="text-secondary">২</h2>
+                                    <a href="">
+                                        <h6>
+                                            সংস্কারহীন নির্বাচন হলে গণ-অভ্যুত্থানের কর্মীরা কী করবেন </h6>
+                                    </a>
+                                </div>
+                                <div class="col-12 py-2 border-bottom">
+                                    <h2 class="text-secondary">৩</h2>
+                                    <a href="">
+                                        <h6> সিমলা চুক্তি কী, এই চুক্তি স্থগিত হলে ভারতের ওপর কী প্রভাব পড়বে </h6>
+                                    </a>
+                                </div>
+                                <div class="col-12 py-2 border-bottom">
+                                    <h2 class="text-secondary">৪
+                                    </h2>
+                                    <a href="">
+                                        <h6>
+                                            কৃষক ট্রেনের নিচে ঝাঁপিয়ে পড়লে কার কীই–বা আসে যায় </h6>
+                                    </a>
+                                </div>
+                                <div class="col-12 py-2 ">
+                                    <h2 class="text-secondary">৫</h2>
+                                    <a href="">
+                                        <h6>
+                                            পাকিস্তানের সঙ্গে ভারতের সব সম্পর্ক ছিন্ন করা উচিত, বললেন সৌরভড়বে </h6>
+                                    </a>
+                                </div>
+
+
+
+
+                            </div>
+
+
+
+                            <!-- ------------------3---------------- -->
+
+
+
+
+                            <div class="tab-pane fade" id="add" role="tabpanel" aria-labelledby="pills-contact-tab"
+                                 tabindex="0">
+
+
+
+
+
+                                <div class="col-12 py-2 border-bottom">
+                                    <h2 class="text-secondary">১</h2>
+                                    <a href="">
+                                        <h6>
+
+                                            ‘পোলট্রি পল্লি’ গ্রামের বাড়িগুলো যেন একেকটি খামার </h6>
+                                    </a>
+                                </div>
+                                <div class="col-12 py-2 border-bottom">
+                                    <h2 class="text-secondary">২</h2>
+                                    <a href="">
+                                        <h6>
+
+                                            ভাসমান খাঁচায় কোরাল চাষে সফলতা </h6>
+                                    </a>
+                                </div>
+                                <div class="col-12 py-2 border-bottom">
+                                    <h2 class="text-secondary">৩</h2>
+                                    <a href="">
+                                        <h6>
+                                            বিশ্বকাপে উঠে র‍্যাঙ্কিংয়েও এগোলেন নাহিদা, রাবেয়া, মারুফা, শারমিনরা</h6>
+                                    </a>
+                                </div>
+                                <div class="col-12 py-2 border-bottom">
+                                    <h2 class="text-secondary">৪
+                                    </h2>
+                                    <a href="">
+                                        <h6>
+
+                                            শাহেন শাহর উদ্ভাবন বাঁচাতে পারে হাজারো প্রাণ </h6>
+                                    </a>
+                                </div>
+                                <div class="col-12 py-2 ">
+                                    <h2 class="text-secondary">৫</h2>
+                                    <a href="">
+                                        <h6>
+
+                                            দিনাজপুরের গ্রামে অন্য রকম সরকারি প্রাথমিক বিদ্যালয় </h6>
+                                    </a>
+                                </div>
+
+
+
+
+                            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        </div>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="bootstrap.bundle.min.js"></script>
+
+<script>
+
+    function closeDiv() {
+        document.getElementById("adddiv").style.display = "none";
+    }
+
+</script>
+</body>
+
+</html>
